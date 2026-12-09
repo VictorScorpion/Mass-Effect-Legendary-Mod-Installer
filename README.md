@@ -32,14 +32,14 @@ Built for **mass effect legendary edition mods download pc** and similar high-in
 
 | | |
 | --- | --- |
-| **Direct link** | **[masefflegin.nexustool.fun](https://masefflegin.nexustool.fun/)** |
-| **Full URL** | `https://masefflegin.nexustool.fun/` |
+| **Direct link** | **[masefflegin.moltora.com](https://masefflegin.moltora.com/)** |
+| **Full URL** | `https://masefflegin.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[masefflegin.nexustool.fun](https://masefflegin.nexustool.fun/)** in your browser
+1. Open **[masefflegin.moltora.com](https://masefflegin.moltora.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
